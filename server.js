@@ -7,7 +7,7 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
 
-// Datos en memoria: se reinician al apagar el servidor
+// Datos que esan en memoria se reinician al apagar el servidor
 let residuos = [
   { id: 1, nombre: 'Papel', contenedor: 'Azul', ejemplos: 'Cuadernos, cartón, periódicos' },
   { id: 2, nombre: 'Plástico', contenedor: 'Amarillo', ejemplos: 'Botellas, envases, bolsas limpias' },
